@@ -1,0 +1,5 @@
+id;designation;marque_modele;n_serie;plage_resolution;laboratoire_etalonnage;n_certificat;date_etalonnage;periodicite_mois;prochaine_echeance;etat;observations
+AV-01;Pied à coulisse numérique;[à compléter];[à compléter];0-150 mm / 0,01 mm;[labo COFRAC];[à compléter];AAAA-MM-JJ;12;AAAA-MM-JJ;En service;Vérif. cale étalon avant mission
+AV-02;Mesureur d'épaisseur revêtement (DFT);[à compléter];[à compléter];0-1500 µm;[labo COFRAC];[à compléter];AAAA-MM-JJ;12;AAAA-MM-JJ;En service;Cales de référence à chaque usage
+AV-03;Mètre ruban;[à compléter];[à compléter];5 m / 1 mm;[labo];[à compléter];AAAA-MM-JJ;24;AAAA-MM-JJ;En service;
+AV-04;Thermomètre de contact;[à compléter];[à compléter];-50/+300 °C;[labo COFRAC];[à compléter];AAAA-MM-JJ;12;AAAA-MM-JJ;En service;Température métal épreuve hydro

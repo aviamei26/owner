@@ -24,6 +24,9 @@
 | Investissement & IA | `memoire/investissement-ia.md` |
 | Décisions prises & leçons apprises | `memoire/journal.md` |
 | Règles d'entretien de cette mémoire | `memoire/README.md` |
+| Système qualité léger (ISO/IEC 17020) | `qualite/MANUEL-QUALITE.md` |
+| Kit mission (check-lists, modèle de rapport) | `kit-mission/README.md` |
+| Plaquette FR/EN (source HTML, PDF via script) | `plaquette/generer.py` |
 
 ## Skills disponibles à privilégier
 - `prepa-vol` : briefing, METAR/TAF/NOTAM, dégagements, PA.

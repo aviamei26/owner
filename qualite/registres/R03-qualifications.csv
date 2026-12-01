@@ -1,0 +1,7 @@
+domaine;qualification_ou_preuve;organisme;n_certificat;date_obtention;echeance;preuve_stockee_ou;observations
+Formation initiale;Ingénieur conception mécatronique, spécialisation Énergies;ENS Cachan;-;[AAAA];-;Hors dépôt;
+Électrique / ATEX;Qualification ATEX;INERIS;[à compléter];[AAAA-MM];[AAAA-MM];Hors dépôt;Vérifier les conditions de renouvellement
+CND;[ex. ISO 9712 / COFREND, méthode, niveau — si détenu];[organisme];[à compléter];[AAAA-MM];[AAAA-MM];Hors dépôt;
+Agrément agence;[Agence A — évaluation inspecteur];[Agence A];-;[AAAA-MM];[AAAA-MM];Hors dépôt;
+Veille normative;API 682 — lecture de l'édition en vigueur;Autoformation;-;[AAAA-MM];-;-;
+Formation continue;[intitulé];[organisme];-;[AAAA-MM];-;Hors dépôt;Au moins 1 action par an

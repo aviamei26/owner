@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plaquette AVIAMEI</title><style>
+@page { size: A4; margin: 0; }
+:root { --navy:#0f2a44; --ink:#1d2733; --mute:#5b6876; --line:#d9dee4; --accent:#c8862a; --bg:#ffffff; --soft:#f3f5f7; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { background:var(--bg); }
+body { font-family:Inter, "Helvetica Neue", Arial, sans-serif; color:var(--ink); font-size:9.6pt; line-height:1.45;
+       -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.page { width:210mm; height:297mm; overflow:hidden; margin:0 auto; display:flex; flex-direction:column; }
+header { background:var(--navy); color:#fff; padding:15mm 16mm 10mm; }
+.brand { display:flex; align-items:baseline; gap:10px; }
+.brand h1 { font-size:28pt; letter-spacing:.14em; font-weight:800; }
+.brand span { font-size:11pt; font-weight:500; opacity:.85; letter-spacing:.04em; }
+.rule { width:42px; height:3px; background:var(--accent); margin:9px 0 8px; }
+.accroche { font-size:12pt; font-weight:600; }
+.intro { margin-top:6px; max-width:150mm; opacity:.85; font-size:9.6pt; }
+.chiffres { display:grid; grid-template-columns:repeat(4,1fr); border-bottom:1px solid var(--line); }
+.chiffre { padding:6mm 0 5mm; text-align:center; }
+.chiffre + .chiffre { border-left:1px solid var(--line); }
+.chiffre b { display:block; font-size:20pt; font-weight:700; color:var(--navy); line-height:1.1; }
+.chiffre small { color:var(--mute); font-size:8.4pt; }
+main { padding:7mm 16mm 0; display:grid; grid-template-columns:1fr 1fr; gap:6mm 10mm; flex:1; align-content:start; }
+h2 { font-size:8.4pt; text-transform:uppercase; letter-spacing:.14em; color:var(--navy); font-weight:700;
+     padding-bottom:4px; border-bottom:2px solid var(--accent); display:inline-block; margin-bottom:9px; }
+ul.points { list-style:none; }
+ul.points li { padding:4px 0 4px 14px; position:relative; border-bottom:1px solid var(--soft); }
+ul.points li::before { content:""; position:absolute; left:0; top:10px; width:5px; height:5px; background:var(--accent); }
+dl.spec div { display:flex; justify-content:space-between; gap:8px; padding:5px 0; border-bottom:1px solid var(--soft); }
+dl.spec dt { font-weight:600; }
+dl.spec dd { color:var(--mute); text-align:right; }
+.eng div { padding:5px 0; border-bottom:1px solid var(--soft); }
+.eng b { color:var(--navy); }
+.eng span { color:var(--mute); }
+.refs { grid-column:1 / -1; }
+.refs .ligne { display:grid; grid-template-columns:44mm 1fr; padding:5px 0; border-bottom:1px solid var(--soft); }
+.refs .ligne em { font-style:normal; color:var(--mute); font-size:8.6pt; padding-top:1px; }
+.refs .ligne p { font-weight:500; }
+footer { margin-top:6mm; background:var(--soft); padding:7mm 16mm; display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:8mm; }
+footer h3 { font-size:7.8pt; text-transform:uppercase; letter-spacing:.12em; color:var(--mute); font-weight:600; margin-bottom:3px; }
+footer p { font-size:9pt; }
+footer .contact p { line-height:1.55; }
+@media screen { body { background:#e7eaee; } .page { box-shadow:0 2px 18px rgba(15,42,68,.15); margin:16px auto; background:#fff; } }
+@media screen and (max-width:820px) {
+  .page { width:auto; height:auto; margin:0; }
+  header, main, footer { padding-left:16px; padding-right:16px; }
+  main, footer { grid-template-columns:1fr; }
+  .chiffres { grid-template-columns:repeat(2,1fr); }
+  .refs .ligne { grid-template-columns:1fr; }
+}
+</style></head>
+<body><div class="page">
+<header>
+  <div class="brand"><h1>AVIAMEI</h1><span>Inspection &amp; Expediting</span></div>
+  <div class="rule"></div>
+  <p class="accroche">Inspection tierce partie et expediting — Oil &amp; Gas</p>
+  <p class="intro">Nous témoignons, mesurons et rapportons — sans complaisance et sans délai. Ingénieur mécatronicien et pilote de ligne, le fondateur applique à chaque inspection la discipline du cockpit : préparation, check-lists, débriefing.</p>
+</header>
+<section class="chiffres"><div class="chiffre"><b>10+</b><small>ans d&#x27;expérience terrain</small></div><div class="chiffre"><b>40+</b><small>fabricants inspectés</small></div><div class="chiffre"><b>20+</b><small>projets internationaux</small></div><div class="chiffre"><b>2019</b><small>création d&#x27;AVIAMEI</small></div></section>
+<main>
+  <section><h2>Services</h2><ul class="points"><li>Inspection fournisseur et surveillance de fabrication</li><li>Témoignage FAT / SAT, épreuves hydrauliques, essais de performance</li><li>Contrôles dimensionnels, visuels, peinture, revue documentaire (MDR)</li><li>Électrique et ATEX</li><li>Expediting : suivi d&#x27;avancement, colisage, release (IRN)</li></ul></section>
+  <section><h2>Spécialités et référentiels</h2><dl class="spec"><div><dt>Machines tournantes</dt><dd>API 676 · API 682</dd></div><div><dt>Équipements sous pression</dt><dd>ASME VIII · CODAP · DESP</dd></div><div><dt>Électrique &amp; ATEX</dt><dd>IEC 60079 · 2014/34/UE · qualifié INERIS</dd></div><div><dt>CND &amp; matériaux</dt><dd>Revue CND, certificats EN 10204</dd></div></dl></section>
+  <section class="refs"><h2>Références</h2><div class="ligne"><em>Clients finaux &amp; EPC</em><p>ADNOC · Saipem · Technip Energies · BP · PDO · Petrobras · TÜPRAŞ</p></div><div class="ligne"><em>Projets</em><p>Hail &amp; Ghasha · FPSO Kaminho · FPSO P-78 · Dalma Gas · West-to-East Pipeline · BP GH Lingen</p></div><div class="ligne"><em>Missions pour le compte de</em><p>DNV · Intertek · Fulkrum · Intersica</p></div></section>
+  <section class="eng" style="grid-column:1 / -1"><h2>Nos engagements</h2><div><b>Rapport flash le jour même</b> — <span>rapport complet sous 24 h ouvrées</span></div><div><b>Verdict lisible en 30 secondes</b> — <span>preuves chiffrées et photos en annexe</span></div><div><b>Impartialité</b> — <span>système qualité aligné sur ISO/IEC 17020, organisme de type A</span></div><div><b>Confidentialité</b> — <span>données client cloisonnées, jamais publiées</span></div></section>
+</main>
+<footer>
+  <div class="contact"><h3>Contact</h3>
+    <p><b>[Prénom Nom], fondateur</b><br>[email professionnel]<br>[+33 …]<br>[site / LinkedIn]</p></div>
+  <div><h3>Zone d&#x27;intervention</h3><p>Basé près d&#x27;Angers — France, Europe, Moyen-Orient, international</p></div>
+  <div><h3>Langues</h3><p>Français · Arabe · Anglais · Espagnol</p></div>
+</footer>
+</div></body></html>

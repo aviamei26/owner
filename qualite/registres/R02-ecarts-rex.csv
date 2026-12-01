@@ -1,0 +1,2 @@
+n;date;type(ecart/reclamation/recours/rex);mission(anonymisee);description;cause_racine;correction;action_systeme;doc_modifie;statut;verif_efficacite
+2026-001;2026-12-01;rex;Exemple — Fabricant A, pompe;Certificat du manomètre du banc expiré, découvert le jour de l'épreuve;Pas de demande des certificats avant la visite;Essai reporté de 2 h, manomètre remplacé;Demander les certificats d'étalonnage dans le mail de préparation J-3;kit-mission/CL-00-preparation-cloture.md;Clos;À vérifier en revue annuelle
