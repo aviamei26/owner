@@ -30,6 +30,6 @@
 - `rapport-inspection` : rapports TPI / FAT / IRN au format AVIAMEI ou client.
 
 ## Règles permanentes
-- Ne jamais mettre de données client confidentielles (prix, plans, NOI nominatives) dans ce dépôt.
+- Ne jamais mettre de données client confidentielles (prix, plans, NOI nominatives) dans ce dépôt — garde-fous auto : `.gitignore` + hook `.claude/hooks/verif-confidentialite.sh`.
 - Toute préférence ou correction répétée ⇒ l'ajouter ici (1 ligne) ou dans la fiche concernée.
 - Travail sur branche `claude/*`, jamais directement sur `main` sans accord.

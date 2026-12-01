@@ -1,0 +1,30 @@
+# --- Confidentialité : rien de client ne doit entrer dans ce dépôt ---
+# Documents et livrables (rapports, plans, PV, NOI, offres)
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.msg
+*.eml
+*.dwg
+*.dxf
+# Photos d'inspection
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp4
+# Dossiers de travail locaux
+confidentiel/
+clients/
+rapports/
+photos/
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+.claude/settings.local.json

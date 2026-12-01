@@ -11,3 +11,8 @@ Principe : **chargement progressif**. `CLAUDE.md` = index court toujours chargé
 
 ## Commande type pour mettre à jour
 > « Ajoute à la mémoire : … » → Claude choisit la bonne fiche, ajoute 1–3 lignes, commit.
+
+## Garde-fous de confidentialité (automatiques)
+- `.gitignore` : exclut PDF, Office, plans, photos, mails et les dossiers `confidentiel/`, `clients/`, `rapports/`, `photos/`.
+- Hook `.claude/hooks/verif-confidentialite.sh` : bloque tout `git commit` lancé par Claude si les ajouts contiennent un tampon de diffusion en majuscules, un n° de NOI ou de commande, un prix ou un secret (clé d'accès, mot de passe, clé privée).
+- Règle : on garde ici les **méthodes et préférences**, jamais les **données client**. Anonymiser (« Fabricant A », « Projet X ») si un exemple est utile.
